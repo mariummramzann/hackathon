@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Newsletter App</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.navbar{
+  font-size: 1.5rem;
+}
+
+.nav-link {
+  font-weight: 500;
+  margin-right: 15px;
+}
+#newsletterapp{
+    color :#28a745;
+}
+.hero h1 {
+  font-size: 2.5rem;
+  line-height: 1.3;
+}
+
+.hero .btn-success {
+  background-color: #28a745;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+.hero2 h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.hero2 p {
+  font-size: 1.2rem;
+}
+
+.features .feature-box h5 {
+  font-size: 1.1rem;
+}
+
+.features .feature-box p {
+  font-size: 0.95rem;
+  margin-top: 5px;
+}
+
+.features img {
+  max-width: 80%;
+}
+.why-section h3 {
+  font-size: 1.8rem;
+}
+
+.why-section p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.services {
+  background-color: #f9dca5; 
+}
+
+.services .card {
+  border: none;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+  position: relative;
+}
+
+.services .quote-mark {
+  position: absolute;
+  bottom: 10px;
+  right: 15px;
+  font-size: 3rem;
+  color: rgba(0, 0, 0, 0.1);
+  font-weight: bold;
+}
+.reading-section h2 {
+  font-size: 2rem;
+}
+
+.testimonials .testimonial-box {
+  position: relative;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.testimonials .testimonial-box p{
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.testimonials .quote-mark {
+  position: absolute;
+  bottom: 10px;
+  right: 15px;
+  font-size: 3rem;
+  color: rgba(0, 0, 0, 0.1);
+  font-weight: bold;
+}
+.subscribe-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.subscribe-section ul {
+  font-size: 1rem;
+}
+
+.subscribe-section .btn-success {
+  border-radius: 25px;
+  padding: 12px 30px;
+}
+
+.footer h6 {
+  margin-bottom: 15px;
+}
+
+.footer ul li {
+  margin-bottom: 8px;
+}
+
+.footer a:hover {
+  color: #28a745;
+}
+.bottom-footer {
+  font-size: 0.9rem;
+}
+
+.bottom-footer a:hover {
+  text-decoration: underline;
+}
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar fw-bold text-success" href="#">NEWSLETTER<span class="text-dark">App</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">How it works</a></li>
+          <li class="nav-item"><a  id="newsletterapp" class="nav-link" href="#">Why NewsletterApp?</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+          <li class="nav-item"><a class="btn btn-outline-success ms-3" href="#">Login</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <h1 class="fw-bold">Bring back the joy of <br> reading newsletters</h1>
+          <p class="lead text-muted">Discover, subscribe and manage all your email newsletters in one place.</p>
+          <a href="#" class="btn btn-success btn-lg mt-3">TRY FOR FREE</a>
+        </div>
+        <div class="col-md-6 text-center">
+          <img src="Frame[1].png" alt="Newsletter Illustration" class="img-fluid">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hero2 py-5 bg-light text-center">
+    <div class="container">
+      <h2 class="fw-bold">Why Newsletter-App? How to enjoy your feed?</h2>
+      <p class="lead text-success">Be ready for an amazing experience.</p>
+    </div>
+  </section>
+
+<section class="features py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <div class="col-md-4 d-flex flex-column gap-4">
+        <div class="feature-box text-end">
+          <h5 class="fw-bold text-success border-start border-3 border-success ps-2">Kill The Spam</h5>
+          <p class="text-muted">Use Newsletter email to subscribe to newsletters. Win the battle against spam. Earn more time for a joyful reading.</p>
+        </div>
+
+        <div class="feature-box text-end">
+          <h5 class="fw-bold text-success border-start border-3 border-success ps-2">Be part of Newsletter community</h5>
+          <p class="text-muted">Join top experts for a chat on the topics and trends that matter to you.</p>
+        </div>
+
+        <div class="feature-box text-end">
+          <h5 class="fw-bold text-success border-start border-3 border-success ps-2">Discover Newsletters</h5>
+          <p class="text-muted">Browse through your interests and find the ultimate content. Inspire yourself!</p>
+        </div>
+      </div>
+
+      <div class="col-md-4 text-center">
+        <img src="Frame[1].png" alt="Newsletter Illustration" class="img-fluid">
+      </div>
+
+      <div class="col-md-4 d-flex flex-column gap-4">
+        <div class="feature-box text-start">
+          <h5 class="fw-bold text-success border-start border-3 border-success ps-2">One-Click Unsubscribe</h5>
+          <p class="text-muted">Don't like what you're reading? Remove the feed and never see it again.</p>
+        </div>
+
+        <div class="feature-box text-start">
+          <h5 class="fw-bold text-success border-start border-3 border-success ps-2">Control Your Feed</h5>
+          <p class="text-muted">Group newsletters into folders, create labels, quickly mark as read and update the appearance.</p>
+        </div>
+
+        <div class="feature-box text-start">
+          <h5 class="fw-bold text-success border-start border-3 border-success ps-2">Enjoy Newsletter</h5>
+          <p class="text-muted">No ads and spam in this app. Take reading and sharing to the next level with Letterbox.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="news" class="why-section py-5 bg-light">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <h3 class="fw-bold mb-3 ">WHY NEWSLETTER-APP?</h3>
+        <p class="text-muted">
+          Newsletter-App is a brand new application for newsletters reading. 
+          With Newsletter-App, you will have the chance to bring back the joy 
+          of newsletter reading. There are no ads, no spam emails and...
+        </p>
+        <a href="#" class="btn btn-success mt-3">READ MORE</a>
+      </div>
+      <div class="col-md-6">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card p-4 h-100 shadow-sm">
+          <h6 class="fw-bold text-success">BUSINESS DEVELOPMENT</h6>
+          <p class="mb-1"><span class="text-danger fw-bold">a</span><span class="text-muted">genus</span></p>
+          <p class="text-muted">Lorem ipsum dolor sit amet, adhuc nulla definiebas mei ad, ei doming aperiam delicata est. Lorem ipsum dolor sit amet.</p>
+          <div class="quote-mark">❝</div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-4 h-100 shadow-sm">
+          <h6 class="fw-bold text-success">DIGITAL MARKETING</h6>
+          <p class="mb-1"><span class="text-danger fw-bold">a</span><span class="text-muted">genus</span></p>
+          <p class="text-muted">Lorem ipsum dolor sit amet, adhuc nulla definiebas mei ad, ei doming aperiam delicata est. Lorem ipsum dolor sit amet.</p>
+          <div class="quote-mark">❝</div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-4 h-100 shadow-sm">
+          <h6 class="fw-bold text-success">TECHNOLOGIES</h6>
+          <p class="mb-1"><span class="text-danger fw-bold">a</span><span class="text-muted">genus</span></p>
+          <p class="text-muted">Lorem ipsum dolor sit amet, adhuc nulla definiebas mei ad, ei doming aperiam delicata est. Lorem ipsum dolor sit amet.</p>
+          <div class="quote-mark">❝</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="reading-section py-5 bg-light text-center">
+  <div class="container">
+    <h2 class="fw-bold mb-3">Enjoy reading newsletters</h2>
+    <p class="text-muted mb-4">
+      Read valuable, high-quality content based on your intest and expertise
+    </p>
+  </div>
+</section>
+
+<section class="testimonials py-5">
+  <div class="container">
+    <h5 class="text-center text-success fw-bold mb-5">Join 1000+ Happy Premium Users</h5>
+    <div class="row g-4">
+      
+      <div class="col-md-4">
+        <div class="testimonial-box p-4 shadow-sm h-100">
+          <p class="mb-4">
+            Lorem ipsum dolor sit amet, adhuc nulla definiebas mei ad, ei doming aperiam delicata est.
+          </p>
+          <div class="d-flex align-items-center">
+            <img src="circle.png" alt="User" class="rounded-circle me-3" width="50" height="50">
+            <div>
+              <h6 class="mb-0 fw-bold">Savannah Miles</h6>
+              <small class="text-muted">brand manager</small>
+            </div>
+          </div>
+          <div class="quote-mark">❝</div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="testimonial-box p-4 shadow-sm h-100">
+          <p class="mb-4">
+            Lorem ipsum dolor sit amet, adhuc nulla definiebas mei ad, ei doming aperiam delicata est.
+          </p>
+          <div class="d-flex align-items-center">
+            <img src="circle.png" alt="User" class="rounded-circle me-3" width="50" height="50">
+            <div>
+              <h6 class="mb-0 fw-bold">Savannah Miles</h6>
+              <small class="text-muted">brand manager</small>
+            </div>
+          </div>
+          <div class="quote-mark">❝</div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="testimonial-box p-4 shadow-sm h-100">
+          <p class="mb-4">
+            Lorem ipsum dolor sit amet, adhuc nulla definiebas mei ad, ei doming aperiam delicata est.
+          </p>
+          <div class="d-flex align-items-center">
+            <img src="circle.png" alt="User" class="rounded-circle me-3" width="50" height="50">
+            <div>
+              <h6 class="mb-0 fw-bold">Savannah Miles</h6>
+              <small class="text-muted">brand manager</small>
+            </div>
+          </div>
+          <div class="quote-mark">❝</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section class="subscribe-section py-5 bg-dark text-white">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <div class="col-md-6">
+        <h2 class="fw-bold">Bring back the joy of reading newsletters</h2>
+        <p class="text-success fw-semibold">
+          Subscribe and be ready for an amazing experience
+        </p>
+        <ul class="list-unstyled mt-4">
+          <li class="mb-2">
+            <i class="bi bi-check-circle-fill text-success me-2"></i>
+            Save time and read your newsletters in one place.
+          </li>
+          <li class="mb-2">
+            <i class="bi bi-check-circle-fill text-success me-2"></i>
+            Organize your newsletter feed according to your interests.
+          </li>
+          <li class="mb-2">
+            <i class="bi bi-check-circle-fill text-success me-2"></i>
+            Forget about newsletters emails and focus only in reading.
+          </li>
+        </ul>
+        <a href="#" class="btn btn-success btn-lg mt-3">SUBSCRIBE</a>
+      </div>
+
+      <div class="col-md-6 text-center">
+        <img src="XMLID 3.png" alt="Subscribe Illustration" class="img-fluid">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer py-5 bg-white text-dark">
+  <div class="container">
+    <div class="row">
+      
+      <div class="col-md-4 mb-4">
+        <h6 class="fw-bold text-success">Get started</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-dark text-decoration-none">Blog</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Site Map</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">F.A.Q.</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <h6 class="fw-bold text-success">Pricing</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-dark text-decoration-none">Bronze</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Silver</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Gold</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <h6 class="fw-bold text-success">Follow</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-dark text-decoration-none">Facebook</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">LinkedIn</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Twitter</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-4 small text-muted">
+      Data is a real-time snapshot *Data is delayed at least 15 minutes. 
+      Global Olives and Natural product, Market and Analysis.
+    </div>
+  </div>
+</footer>
+<div class="bottom-footer bg-success text-white py-3">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+    
+    <div class="footer-links mb-2 mb-md-0">
+      <a href="#" class="text-white text-decoration-none me-3">Privacy Policy</a>
+      <a href="#" class="text-white text-decoration-none me-3">Personal Information</a>
+      <a href="#" class="text-white text-decoration-none">Terms of Service</a>
+    </div>
+    
+    <div class="footer-copy text-md-end">
+      <span class="me-2">2021</span>
+      <strong>NEWSLETTER</strong><span class="small">APP</span>
+    </div>
+
+  </div>
+</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
